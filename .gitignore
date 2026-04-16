@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Sensitive Data
+config.yaml
+clients/*.yaml
+.env
+.env.local
+credentials.json
+tokens.json
+
+# Memory & Logs (keep these in .gitignore as they're session-specific)
+memory/*.json
+logs/
+*.log
+
+# Generated Content
+output/
+generated_videos/
+temp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# Test Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Large Files
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wav
+*.mp3

@@ -1,0 +1,6 @@
+Pillow==10.1.0
+numpy==1.24.3
+requests==2.31.0
+PyYAML==6.0.1
+python-telegram-bot==20.7
+schedule==1.2.1
